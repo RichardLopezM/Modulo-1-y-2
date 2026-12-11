@@ -1,0 +1,7 @@
+[
+  {"id": 1, "categoria": "Electrónica", "monto": 1250.50, "estado": "completado"},
+  {"id": 2, "categoria": "Hogar", "monto": 320.00, "estado": "completado"},
+  {"id": 3, "categoria": "Electrónica", "monto": 890.00, "estado": "cancelado"},
+  {"id": 4, "categoria": "Oficina", "monto": 150.75, "estado": "completado"},
+  {"id": 5, "categoria": "Hogar", "monto": 480.25, "estado": "completado"}
+]
